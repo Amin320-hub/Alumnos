@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#F2FFFFFF"
+    android:clickable="true"
+    android:focusable="true"
+    tools:context=".ui.NuevoAlumnoFragment">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/nuevo_alumno_title"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#333333"
+        android:gravity="center"
+        android:layout_marginBottom="32dp"
+        android:layout_marginTop="20dp"/>
+
+    <EditText
+        android:id="@+id/texto_nombre"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:background="@drawable/fondo_cristal"
+        android:elevation="2dp"
+        android:hint="@string/introduce_tu_nombre"
+        android:inputType="textPersonName"
+        android:layout_marginBottom="16dp"/>
+
+    <EditText
+        android:id="@+id/texto_nota"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:background="@drawable/fondo_cristal"
+        android:elevation="2dp"
+        android:hint="@string/introduce_tu_nota"
+        android:inputType="numberDecimal"
+        android:layout_marginBottom="32dp"/>
+
+    <Button
+        android:id="@+id/boton_guardar"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="@string/guardar"
+        android:backgroundTint="#000000"
+        android:textColor="@android:color/white"
+        android:textSize="16sp"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/boton_cancelar"
+        style="?android:attr/buttonBarButtonStyle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#000000"
+        android:text="@string/cancelar"
+        android:textColor="#FF3B30"/>
+
+</LinearLayout>

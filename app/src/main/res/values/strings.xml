@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Gestión de Alumnos Room</string>
+
+    <string name="nuevo_alumno_title">Nuevo Alumno</string>]<string name="introduce_tu_nombre">Introduce el nombre</string>
+    <string name="guardar">Guardar</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="introduce_tu_nota">Introduce la nota (0-10)</string>
+</resources>
